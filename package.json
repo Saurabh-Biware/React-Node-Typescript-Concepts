@@ -4,7 +4,9 @@
   "scripts": {
     "demo": "npx ts-node simple-demo.ts",
     "stream-demo": "npx ts-node stream-demo.ts",
-    "react-demo": "npm run dev",
+    "react-demo": "npx ts-node react-demo.ts",
+    "sql-demo": "npx ts-node sql-demo.ts",
+    "mongodb-demo": "npx ts-node mongodb-demo.ts",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
